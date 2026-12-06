@@ -1,0 +1,8 @@
+[build]
+  command = "mkdir -p public/womensafetyproject && rsync -a --delete --delete-excluded --exclude=/showlivealert/server.js --exclude=/showlivealert/init_db.sql --exclude=/showlivealert/package.json --exclude=/volunteer/ womensafetyproject/ public/womensafetyproject/"
+  publish = "public"
+
+[[redirects]]
+  from = "/"
+  to = "/womensafetyproject/home/"
+  status = 302

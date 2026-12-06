@@ -25,8 +25,7 @@
   <!-- Navbar -->
   <nav class="navbar navbar-expand-lg navbar-light fixed-top shadow-sm bg-white py-3">
     <div class="container">
-      <a class="navbar-brand fw-bold d-flex align-items-center" href="#">
-        <img src="Isha.png" alt="Logo" style="height: 40px; margin-right: 10px;">
+      <a class="navbar-brand fw-bold d-flex align-items-center" href="/">
         <span class="text-danger">SafeSteps</span>
       </a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
@@ -34,14 +33,11 @@
       </button>
       <div class="collapse navbar-collapse" id="navbarNav">
         <ul class="navbar-nav mx-auto">
-          <li class="nav-item"><a class="nav-link active" href="home.html">Home</a></li>
-          <li class="nav-item"><a class="nav-link" href="Features.html">Features</a></li>
-          <li class="nav-item"><a class="nav-link" href="Laws.html">Laws</a></li>
-          <li class="nav-item"><a class="nav-link" href="self.html">Self Defence</a></li>
-          <li class="nav-item"><a class="nav-link" href="Helpline.html">Helpline</a></li>
-          <li class="nav-item"><a class="nav-link" href="Volunteer.html">Volunteer</a></li>
+          <li class="nav-item"><a class="nav-link active" href="/">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="features.html">Features</a></li>
+          <li class="nav-item"><a class="nav-link" href="../womenhelpline/Helpline.html">Helpline</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
         </ul>
-        <button class="btn btn-danger rounded-pill px-4" onclick="window.location.href='Login.html'">Login</button>
       </div>
     </div>
   </nav>
@@ -52,32 +48,32 @@
     <div class="carousel-inner">
 
       <!-- Slide 1 -->
-      <div class="carousel-item active" style="background-image: url('slide1.webp');">
+      <div class="carousel-item active" style="background: linear-gradient(135deg, #281525, #702b45);">
         <div class="overlay"></div>
         <div class="container text-center hero-content">
           <h1 class="mb-3">Your Safety, Our Priority.</h1>
-          <p class="lead">SafeSteps empowers women with quick access to emergency help — anytime, anywhere.</p>
-          <a href="#quick-actions" class="btn btn-lg btn-danger mt-3">Access Emergency Tools</a>
+          <p class="lead">Find helpline numbers and explore personal safety demos.</p>
+          <a href="../womenhelpline/Helpline.html" class="btn btn-lg btn-danger mt-3">Find Helpline Numbers</a>
         </div>
       </div>
 
       <!-- Slide 2 -->
-      <div class="carousel-item" style="background-image: url('slide2.jpg');">
+      <div class="carousel-item" style="background: linear-gradient(135deg, #261d38, #554678);">
         <div class="overlay"></div>
         <div class="container text-center hero-content">
-          <h1 class="mb-3">Help is Just a Tap Away</h1>
-          <p class="lead">Real-time SOS alerts and location sharing for your peace of mind.</p>
-          <a href="Features.html" class="btn btn-lg btn-primary mt-3">Explore Features</a>
+          <h1 class="mb-3">Explore Safety Demos</h1>
+          <p class="lead">Try a check-in, speech transcription, or sound detection in your browser.</p>
+          <a href="features.html" class="btn btn-lg btn-light mt-3">Explore Features</a>
         </div>
       </div>
 
       <!-- Slide 3 -->
-      <div class="carousel-item" style="background-image: url('slide3.jpg');">
+      <div class="carousel-item" style="background: linear-gradient(135deg, #38202f, #784333);">
         <div class="overlay"></div>
         <div class="container text-center hero-content">
           <h1 class="mb-3">Stay Safe. Stay Strong.</h1>
           <p class="lead">Empowering women with smart safety tools and awareness.</p>
-          <a href="Volunteer.html" class="btn btn-lg btn-light mt-3">Join as Volunteer</a>
+          <a href="#about" class="btn btn-lg btn-light mt-3">About SafeSteps</a>
         </div>
       </div>
     </div>
@@ -96,53 +92,41 @@
 <!-- Emergency Buttons -->
 <section id="quick-actions" class="py-5">
   <div class="container text-center">
-    <h2 class="section-title mb-4 fw-bold">🚨 Emergency Actions</h2>
-    <p class="section-subtitle mb-5">Help is just a tap away.</p>
+    <h2 class="section-title mb-4 fw-bold">Safety Resources</h2>
+    <p class="section-subtitle mb-5">These demos do not contact emergency services. If you’re in immediate danger, call your local emergency number.</p>
 
     <div class="row g-4 justify-content-center">
       <div class="col-md-3 col-6" data-aos="zoom-in">
-        <a href="sos.html" class="action-card enhanced-card floating-card">
+        <a href="../womenhelpline/Helpline.html" class="action-card enhanced-card floating-card">
           <i class='bx bxs-alarm-exclamation icon text-danger'></i>
-          <h5>SOS</h5>
+          <h5>Helplines</h5>
         </a>
       </div>
       <div class="col-md-3 col-6" data-aos="zoom-in">
-        <a href="danger.html" class="action-card enhanced-card floating-card">
+        <a href="../speechtotextconversionlive/Danger.html" class="action-card enhanced-card floating-card">
           <i class='bx bxs-error icon text-warning'></i>
-          <h5>Danger</h5>
+          <h5>Speech Transcription</h5>
         </a>
       </div>
       <div class="col-md-3 col-6" data-aos="zoom-in">
-        <a href="panic.html" class="action-card enhanced-card floating-card">
-          <i class='bx bx-bell icon text-primary'></i>
-          <h5>Panic</h5>
-        </a>
-      </div>
-      <div class="col-md-3 col-6" data-aos="zoom-in">
-        <a href="scream.html" class="action-card enhanced-card floating-card">
+        <a href="../screamdetector/scream.html" class="action-card enhanced-card floating-card">
           <i class='bx bxs-volume-full icon text-pink'></i>
-          <h5>Scream</h5>
+          <h5>Sound Detection</h5>
         </a>
       </div>
     </div>
 
     <div class="row g-4 justify-content-center mt-3">
       <div class="col-md-4 col-6" data-aos="zoom-in">
-        <a href="safe.html" class="action-card enhanced-card floating-card">
+        <a href="../dailychecking/safe.html" class="action-card enhanced-card floating-card">
           <i class='bx bxs-shield icon text-success'></i>
-          <h5>Safe</h5>
+          <h5>Safety Check-In</h5>
         </a>
       </div>
       <div class="col-md-4 col-6" data-aos="zoom-in">
-        <a href="recognise.html" class="action-card enhanced-card floating-card">
-          <i class='bx bx-show icon text-secondary'></i>
-          <h5>Recognise</h5>
-        </a>
-      </div>
-      <div class="col-md-4 col-6" data-aos="zoom-in">
-        <a href="neighbour.html" class="action-card enhanced-card floating-card">
+        <a href="../neighbourhoodscores/neighbour.html" class="action-card enhanced-card floating-card">
           <i class='bx bxs-home-heart icon text-info'></i>
-          <h5>Neighbour</h5>
+          <h5>Neighbourhood Scores</h5>
         </a>
       </div>
     </div>
@@ -155,26 +139,10 @@
   <section id="about" class="py-5 bg-light">
     <div class="container">
       <div class="row align-items-center">
-        <div class="col-md-6" data-aos="fade-right">
+        <div class="col-md-8 mx-auto text-center" data-aos="fade-up">
           <h2 class="section-title"><span class="brand-font">Isha ~ SafeSteps for Every Woman</span></h2>
-          <p>In today's world, personal safety is a top concern.From SOS alerts to safe zones and awareness initiatives, Isha stands as a shield of strength, ensuring every woman feels safe, seen, and supported — anytime, anywhere. This is more than just an app — it's a lifeline that gives you confidence and security wherever you go.</p>
-          <a href="AboutIsha.html" class="btn btn-danger mt-3 rounded-pill px-4">Learn More</a>
+          <p>Isha brings together helpline information and browser-based safety demos. It is not a monitored emergency response service.</p>
         </div>
-        <div class="col-md-6 text-center" data-aos="fade-left">
-          <img src="ani.gif" alt="animation" class="img-fluid rounded-4 shadow-lg">
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Animation/Illustration Section -->
-  <section id="gallery" class="py-5">
-    <div class="container text-center">
-      <h2 class="section-title mb-4">Secure • Empower • Protect</h2>
-      <div class="d-flex justify-content-center flex-wrap gap-4" data-aos="zoom-in">
-        <img src="Empower.gif" alt="animation" class="gallery-img">
-        <img src="mobile.gif" alt="mobile" class="gallery-img">
-        <img src="travel.gif" alt="security" class="gallery-img">
       </div>
     </div>
   </section>

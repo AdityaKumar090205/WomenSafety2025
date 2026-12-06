@@ -49,7 +49,7 @@
     .hero {
       width: 300px;
       height: 300px;
-      background: url('Hi.gif') no-repeat center/contain;
+      background: radial-gradient(circle, #ffcad4 0 14%, #e86888 15% 30%, #9d4065 31% 46%, transparent 47%);
       filter: drop-shadow(0 0 10px rgba(255,255,255,0.5));
       margin-bottom: 20px;
       animation: floatHero 4s ease-in-out infinite;
@@ -117,7 +117,9 @@
       height: 80px;
       border-radius: 50%;
       border: none;
-      background: url('054cc9c1-7a01-4e90-b0e5-a6ea8d1cc56f.png') no-repeat center/contain;
+      background: #a82949;
+      color: white;
+      font-weight: bold;
       cursor: pointer;
       animation: pulse 2s infinite;
       transition: all 0.3s ease;
@@ -177,20 +179,20 @@
 
   <div class="hero"></div>
 
-  <h1>Women Safety Alert</h1>
-  <p>Smart scream detection to protect and empower 🌸</p>
+  <h1>Sound Detection Demo</h1>
+  <p>This demo does not send alerts or contact emergency services.</p>
 
   <div class="card">
-    <p>Scream detection is active. Stay safe and confident 💪</p>
+    <p>Allow microphone access to try sound detection, or test the alert manually.</p>
     <button onclick="showAlert()">Test Alert</button>
   </div>
 
   <!-- 🆘 Floating SOS button -->
-  <button class="floating-btn" onclick="showAlert()"></button>
+  <button class="floating-btn" onclick="showAlert()">Test alert</button>
 
   <div id="alert-dialog">
-    <h2>🚨 Emergency Detected!</h2>
-    <p>Scream detected — stay calm, help is being notified!</p>
+    <h2>Demo Alert</h2>
+    <p>This alert is only shown on this page. No one has been notified.</p>
   </div>
 
   <script>
